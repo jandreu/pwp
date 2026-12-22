@@ -8,7 +8,7 @@ organizations:
     url: https://www.essex.ac.uk/people/ANDRE09407/Javier-Andreu-Perez
   - name: Human-Centred AI Lab
     url: https://hcai-lab.co.uk/
-bio: I lead the Human-Centred AI Lab at the University of Essex. I study how people and AI systems work together under uncertainty.
+bio: I lead the Human-Centred AI Lab at the University of Essex. I study how people and AI systems work together under uncertainty and vagueness.
 email: j.andreu-perez@essex.ac.uk
 user_groups:
   - Centre for Computational Intelligence
@@ -36,7 +36,7 @@ education:
 
 I lead the [Human-Centred AI Lab](https://hcai-lab.co.uk/) in the Centre for Computational Intelligence at the University of Essex. I also chair the Smart Health Technologies Group, which I founded in 2018.
 
-I study how people and AI systems work together under uncertainty. In one experiment, we asked people who had never used a brain–machine interface to steer a humanoid robot. As they steered, the system adapted to each person's brain signals. My team now studies how eye movements change as people get tired or a task demands more attention.
+I study how people and AI systems work together under uncertainty and vagueness. In one experiment, we asked people who had never used a brain–machine interface to steer a humanoid robot. As they steered, the system adapted to each person's brain signals. My team now studies how eye movements change as people get tired or a task demands more attention.
 
 I joined Essex in 2017 after five years working on machine learning for health at Imperial College London. I became Reader in Human-Centred Artificial Intelligence in 2025.
 
