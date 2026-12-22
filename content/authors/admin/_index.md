@@ -41,9 +41,13 @@ I lead the [Human-Centred AI Lab](https://hcai-lab.co.uk/) in the Centre for Com
 
 I study how people and AI systems work together under uncertainty and vagueness. My goal is to make AI more trustworthy and easier to understand so people can integrate it safely and seamlessly into human systems.
 
+I study how people's bodies respond and adapt when they interact with or supervise robots. My team examines how eye movements change as people get tired or a task demands more attention.
+
 In one experiment, we asked people who had never used a brain–machine interface to steer a humanoid robot. They imagined signalling the robot to move left or right, without having to speak or move a muscle. As they steered, the system adapted to each person's brain signals.
 
-My team now studies how eye movements change as people get tired or a task demands more attention.
+I also study how AI can help explain the different pathways of human brain development. In our work with infants, we use AI to describe patterns of brain activity as rules that neuroscientists can interpret.
+
+I developed a low-cost system for stroke rehabilitation in rural communities.
 
 I joined Essex in 2017 after five years working on machine learning for health at Imperial College London. I became Reader in Human-Centred Artificial Intelligence in 2025.
 
