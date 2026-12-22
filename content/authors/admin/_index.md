@@ -17,6 +17,7 @@ user_groups:
 interests:
   - Explainable AI and fuzzy logic
   - Uncertainty modelling
+  - Approximate inference
   - Brain–machine interfaces
   - Eye tracking and computer vision
   - Human–robot interaction
