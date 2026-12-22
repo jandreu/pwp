@@ -17,9 +17,21 @@ a:focus-visible, button:focus-visible, #email-answer:focus-visible {
 
 #email-check {
   margin-bottom: 1.5rem;
+  max-width: 360px;
 
-  label {
-    display: block;
+  .check-options, .check-prompt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.65rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .check-prompt img {
+    flex: none;
+    border-radius: 0.2rem;
   }
 
   input, button {
@@ -29,9 +41,14 @@ a:focus-visible, button:focus-visible, #email-answer:focus-visible {
     border-radius: 0.2rem;
   }
 
+  input, audio, [type=submit] {
+    display: block;
+    width: 100%;
+    margin: 0.65rem 0;
+  }
+
   input {
-    width: 4rem;
-    margin-right: 0.4rem;
+    letter-spacing: 0.25em;
     color: #1d2127;
     background: white;
   }
@@ -48,6 +65,46 @@ a:focus-visible, button:focus-visible, #email-answer:focus-visible {
 
     &:disabled {
       cursor: wait;
+    }
+  }
+
+  #shape-tiles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+
+    button {
+      position: relative;
+      padding: 0;
+      border: 4px solid white;
+      background: white;
+
+      &:focus-visible {
+        outline: 3px dashed #1d2127;
+        outline-offset: -5px;
+      }
+
+      &:hover, &[aria-pressed=true] {
+        border-color: #71cdf7;
+      }
+
+      &[aria-pressed=true]::after {
+        content: '✓';
+        position: absolute;
+        top: -4px;
+        right: -4px;
+        width: 22px;
+        line-height: 22px;
+        font-weight: bold;
+        background: #71cdf7;
+        color: #1d2127;
+      }
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
   }
 }

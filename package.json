@@ -1,0 +1,11 @@
+{
+  "name": "pwp",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/email-check.test.mjs"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "pureimage": "0.5.0"
+  }
+}

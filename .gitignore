@@ -12,3 +12,4 @@ public/
 
 # Generated for each Netlify deploy
 /netlify/email-key.mjs
+/node_modules/

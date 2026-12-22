@@ -3,6 +3,9 @@
   publish = "public"
   functions = "netlify/functions"
 
+[functions."email-check"]
+  included_files = ["netlify/digits.wav"]
+
 [build.environment]
   HUGO_VERSION = "0.74.3"
   HUGO_ENABLEGITINFO = "true"
