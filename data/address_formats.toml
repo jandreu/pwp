@@ -1,0 +1,1 @@
+en-gb = {order = ['street', 'city', 'postcode', 'country'], delimiters = [', ', ' ', ', ', '']}

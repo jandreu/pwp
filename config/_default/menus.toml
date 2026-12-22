@@ -9,19 +9,29 @@
   weight = 10
 
 [[main]]
-  name = "Posts"
-  url = "#posts"
+  name = "News"
+  url = "https://hcai-lab.co.uk/news.html"
   weight = 20
 
 [[main]]
-  name = "Projects"
+  name = "HCAI Lab"
+  url = "https://hcai-lab.co.uk/"
+  weight = 25
+
+[[main]]
+  name = "Research"
   url = "#projects"
   weight = 30
 
 [[main]]
   name = "Publications"
-  url = "#featured"
+  url = "#publications"
   weight = 40
+
+[[main]]
+  name = "Teaching"
+  url = "#teaching"
+  weight = 50
 
 [[main]]
   name = "Contact"

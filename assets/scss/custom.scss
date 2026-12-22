@@ -1,0 +1,46 @@
+.dark .home-section a,
+.dark .site-footer a,
+.dark #profile a {
+  color: #71cdf7;
+  text-underline-offset: 0.16em;
+
+  &:hover, &:active {
+    color: white;
+    text-decoration: underline;
+  }
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #71cdf7;
+  outline-offset: 3px;
+}
+
+#profile .portrait-title h3 {
+  color: #c6ccd4;
+  text-wrap: balance;
+}
+
+#publications li {
+  margin-bottom: 1.15rem;
+}
+
+#projects h2:first-child {
+  margin-top: 0;
+}
+
+.home-section {
+  padding: 3rem 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 991px) {
+  .home-section {
+    padding: 2rem 0;
+  }
+
+  #navbar-main .navbar-toggler,
+  #navbar-main .nav-link {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

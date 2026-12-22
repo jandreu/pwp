@@ -4,3 +4,8 @@
 # Hugo
 /resources/
 public/
+
+# Private source material
+/CV.pdf
+/JAVIER_JP.jpeg
+*:Zone.Identifier

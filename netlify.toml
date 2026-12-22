@@ -1,5 +1,5 @@
 [build]
-  command = "hugo --gc --minify -b $URL"
+  command = 'hugo --gc --minify --cleanDestinationDir -b "${URL:-https://andreuperez.netlify.app/}"'
   publish = "public"
 
 [build.environment]
@@ -14,6 +14,12 @@
 
 [context.branch-deploy]
   command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
+
+[[redirects]]
+  from = "/post/"
+  to = "https://hcai-lab.co.uk/news.html"
+  status = 301
+  force = true
 
 [[headers]]
   for = "*.webmanifest"
