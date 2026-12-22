@@ -19,7 +19,9 @@ interests:
   - Explainable AI and fuzzy logic
   - Uncertainty modelling
   - Approximate inference
-  - Brain–machine interfaces
+  - Physiological computing
+  - Biophotonics
+  - Physiological signals
   - Eye tracking and computer vision
   - Human–robot interaction
 education:
