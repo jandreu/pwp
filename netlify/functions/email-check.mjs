@@ -1,7 +1,7 @@
 import { createHmac, randomInt, timingSafeEqual } from 'node:crypto';
 import key from '../email-key.mjs';
 
-const headers = { 'Cache-Control': 'private, no-store' };
+const headers = { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex, nofollow' };
 const sign = value => createHmac('sha256', key).update(value).digest('hex');
 
 export default async function emailCheck(request) {
@@ -33,5 +33,6 @@ export default async function emailCheck(request) {
     return new Response(null, { status: 422, headers });
   }
 
-  return Response.json({ email: 'j.andreu-perez@essex.ac.uk' }, { headers });
+  const mailbox = 'j.andreu-perez';
+  return Response.json({ email: `${mailbox}@essex.ac.uk` }, { headers });
 }

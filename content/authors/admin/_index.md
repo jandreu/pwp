@@ -6,9 +6,9 @@ role: Reader in Human-Centred Artificial Intelligence
 organizations:
   - name: University of Essex, Colchester Campus
     url: https://www.essex.ac.uk/people/ANDRE09407/Javier-Andreu-Perez
-  - name: Human-Centred AI Lab
+  - name: Lead of the Human-Centred AI Lab
     url: https://hcai-lab.co.uk/
-  - name: Lead of the Smart Health Technologies Group
+  - name: Chair of the Smart Health Technologies Group
     url: https://www.essex.ac.uk/centres-and-institutes/computational-intelligence/smart-health-technologies-group
 bio: I lead the Human-Centred AI Lab at the University of Essex. I study how people and AI systems work together under uncertainty and vagueness.
 user_groups:
