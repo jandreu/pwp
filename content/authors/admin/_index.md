@@ -39,7 +39,7 @@ education:
 
 I study how people and AI work together under uncertainty and vagueness. My goal is to help people understand AI and vice versa, so we can build trustworthy AI that fits safely into human systems.
 
-At the [Human-Centred AI Lab](https://hcai-lab.co.uk/) in Essex's Centre for Computational Intelligence, we study how people adapt physiologically to working with or supervising robots. In one study, first-time users steered a humanoid robot without speaking or moving. They imagined signalling left or right as the brain–machine interface adapted to their brain signals.
+At the [Human-Centred AI Lab](https://hcai-lab.co.uk/) in Essex's Centre for Computational Intelligence, we develop new AI methods from their theoretical foundations to their physical embodiment in robots. We also study how people adapt physiologically to working with or supervising robots. In one study, first-time users steered a humanoid robot without speaking or moving. They imagined signalling left or right as the brain–machine interface adapted to their brain signals.
 
 We study how fatigue and attention affect eye movements. In our research on brain development, we use AI to turn patterns in infant brain activity into rules neuroscientists can interpret. I've also developed a low-cost system for stroke rehabilitation in rural communities.
 
