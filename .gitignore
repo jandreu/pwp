@@ -9,3 +9,6 @@ public/
 /CV.pdf
 /JAVIER_JP.jpeg
 *:Zone.Identifier
+
+# Generated for each Netlify deploy
+/netlify/email-key.mjs

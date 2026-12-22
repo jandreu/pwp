@@ -8,7 +8,7 @@ title = "Research"
 
 ## EyeWarn
 
-I lead [EyeWarn](https://hcai-lab.co.uk/news/eyewarn-isambard-ai-2025.html), a £1.2 million BBSRC project running from 2024 to 2027. We study whether changes in gaze and pupil size can tell us when someone is mentally fatigued. One challenge is working out how reliable a gaze estimate is when someone looks sharply up or down.
+I lead [EyeWarn](https://www.essex.ac.uk/news/2025/02/27/essex-researchers-secure-million-pound-grant-to-uncover-signs-of-mental-fatigue), a BBSRC project running from 2024 to 2028. We study whether changes in gaze and pupil size can tell us when someone is mentally fatigued. One challenge is working out how reliable a gaze estimate is when someone looks sharply up or down.
 
 ## Explainable AI
 

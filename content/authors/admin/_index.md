@@ -11,7 +11,6 @@ organizations:
   - name: Lead of the Smart Health Technologies Group
     url: https://www.essex.ac.uk/centres-and-institutes/computational-intelligence/smart-health-technologies-group
 bio: I lead the Human-Centred AI Lab at the University of Essex. I study how people and AI systems work together under uncertainty and vagueness.
-email: j.andreu-perez@essex.ac.uk
 user_groups:
   - Centre for Computational Intelligence
   - Human-Centred AI Lab

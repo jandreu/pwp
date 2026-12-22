@@ -8,17 +8,18 @@ weight = 130  # Order that this section will appear.
 title = "Contact"
 subtitle = ""
 
-# Automatically link email and phone?
-autolink = true
-
-# Email form provider
-#   0: Disable email form
-#   1: Netlify (requires that the site is hosted by Netlify)
-#   2: formspree.io
 email_form = 0
-
-# Netlify form settings.
-[netlify]
-  captcha = false  # Enable CAPTCHA challenge to reduce spam?
 +++
+
+<div id="email-check">
+  <button type="button" hidden>Show email address</button>
+  <form hidden>
+    <label for="email-answer"></label>
+    <input id="email-answer" type="text" inputmode="numeric" autocomplete="off" pattern="[0-9]{1,2}" maxlength="2" required aria-describedby="email-status">
+    <button type="submit">Show email</button>
+  </form>
+  <div id="email-status" role="status"></div>
+  <noscript>Enable JavaScript to complete the email check.</noscript>
+</div>
+<script src="/js/email-check.js" defer></script>
 
